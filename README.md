@@ -3,3 +3,5 @@
 I created this repository while learning Git.
 
 Today I learned the daily Git workflow.
+
+My goal is to become comfortable using Git and GitHub.

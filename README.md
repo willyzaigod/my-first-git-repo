@@ -4,7 +4,7 @@ I created this repository while learning Git.
 
 Today I learned the daily Git workflow.
 
-My goal is to master Git and GitHub basics..
+My goal is to become confident with Git and master GitHub basics.
 
 I pushed this project to GitHub.
 

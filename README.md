@@ -1,17 +1,27 @@
 # My First Git Repo
 
-I created this repository while learning Git.
+This repository is my hands-on practice space for learning Git and GitHub.
 
-Today I learned the daily Git workflow.
+## What I Learned
 
-My goal is to become confident with Git and master GitHub basics.
+- Creating a repository with `git init`
+- Checking changes with `git status` and `git diff`
+- Saving history with `git add` and `git commit`
+- Working with branches using `git switch`
+- Uploading changes with `git push`
+- Downloading changes with `git fetch` and `git pull`
+- Opening and merging a Pull Request
+- Ignoring files with `.gitignore`
 
-I pushed this project to GitHub.
+## Useful Commands
 
-I edited this line directly on GitHub.
+```powershell
+git status
+git add README.md
+git commit -m "Describe the change"
+git push
+```
 
-I can fix my last commit message.
+## Current Goal
 
-This line was added from the cloned repo.
-
-I'm learning how Pull Requests work.
+Become confident using Git and GitHub for real projects.

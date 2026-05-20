@@ -33,3 +33,4 @@ Become confident using Git and GitHub for real projects.
 - Learn when to use rebase
 - Understand GitHub Actions basics
 - Watch GitHub Actions run on pull requests
+- Practice rebasing a branch

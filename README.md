@@ -12,6 +12,7 @@ This repository is my hands-on practice space for learning Git and GitHub.
 - Downloading changes with `git fetch` and `git pull`
 - Opening and merging a Pull Request
 - Ignoring files with `.gitignore`
+- Protecting main with repository rules
 
 ## Useful Commands
 
@@ -32,3 +33,4 @@ Become confident using Git and GitHub for real projects.
 - Learn when to use rebase
 - Understand GitHub Actions basics
 - Watch GitHub Actions run on pull requests
+- Practice rebasing a branch

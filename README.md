@@ -31,3 +31,4 @@ Become confident using Git and GitHub for real projects.
 - Practice resolving merge conflicts
 - Learn when to use rebase
 - Understand GitHub Actions basics
+- Watch GitHub Actions run on pull requests

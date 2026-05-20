@@ -12,6 +12,7 @@ This repository is my hands-on practice space for learning Git and GitHub.
 - Downloading changes with `git fetch` and `git pull`
 - Opening and merging a Pull Request
 - Ignoring files with `.gitignore`
+- Protecting main with repository rules
 
 ## Useful Commands
 

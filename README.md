@@ -35,6 +35,7 @@ Become confident using Git and GitHub for real projects.
 - Understand GitHub Actions basics
 - Watch GitHub Actions run on pull requests
 - Practice rebasing a branch
+- Practice squashing messy branch commits
 
 ## Git Command Cheat Sheet
 

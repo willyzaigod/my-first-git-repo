@@ -13,6 +13,7 @@ This repository is my hands-on practice space for learning Git and GitHub.
 - Opening and merging a Pull Request
 - Ignoring files with `.gitignore`
 - Protecting main with repository rules
+ - Updating an existing pull request by pushing more commits
 
 ## Useful Commands
 

@@ -35,3 +35,17 @@ Become confident using Git and GitHub for real projects.
 - Understand GitHub Actions basics
 - Watch GitHub Actions run on pull requests
 - Practice rebasing a branch
+
+## Git Command Cheat Sheet
+
+```powershell
+git status
+git diff
+git add README.md
+git commit -m "Message"
+git push
+git pull
+git switch -c branch-name
+git merge branch-name
+git fetch --prune
+```
